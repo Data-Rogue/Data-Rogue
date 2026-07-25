@@ -1,5 +1,12 @@
 ### Hey there! I'm Hazmat Harry!
-I'm a developer who programs mostly in python.
+I'm a developer who mainly programs in python!
+____
+
+My specialties:
+- Project structure
+- Splitting big functions into more manageable chunks.
+- Making awesome stuff
+
 
 Heres my current ASCII Stamp:
 
