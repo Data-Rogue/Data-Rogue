@@ -8,9 +8,8 @@ My specialties:
 - Making awesome stuff
 
 ### Highlight:
-***The_Unknown*** is a terminal narrative engine designed for interactive storytelling.
+[***The_Unknown***](https://github.com/Data-Rogue/the_unknown) is a terminal narrative engine designed for interactive storytelling.
 Its ease of use and human-readable structure offer users a simpler way to create immersive stories.
-
 
 --- 
 ### My stamp:
