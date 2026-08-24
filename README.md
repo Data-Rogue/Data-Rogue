@@ -8,7 +8,7 @@ My specialties:
 - Making awesome stuff
 
 
-Heres my current ASCII Stamp:
+Here's my current ASCII Stamp:
 
 
 ```Text
