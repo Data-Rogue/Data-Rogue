@@ -1,15 +1,20 @@
 ### Hey there! I'm Hazmat Harry!
-I'm a developer who mainly programs in python!
+I am a developer who mainly programs in python.
 ____
 
 My specialties:
 - Project structure
-- Splitting big functions into more manageable chunks.
+- Splitting big functions into more manageable chunks
 - Making awesome stuff
 
+### Highlight:
+***The_Unknown*** is a terminal narrative engine designed for interactive storytelling.
+Its ease of use and human-readable structure offer users a simpler way to create immersive stories.
 
-Here's my current ASCII Stamp:
 
+--- 
+### My stamp:
+Here's my current ASCII stamp:
 
 ```Text
       ___    ___     ___    ___  _____    ,
